@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import Headline from './Headline.js';
+import Headline from './Headline';
 
 class Column extends Component {
   render() {
